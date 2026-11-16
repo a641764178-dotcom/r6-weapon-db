@@ -6,6 +6,7 @@
 // 数据核查: 2026-11-05 复核 Ubisoft 官方 news-updates / Y11S3.3 补丁原文 / 社区快讯 #6 / MP1st —— 11/3 发布 Y11S3.3（一次真实武器改动：Commando 9）；11/2 社区快讯确认 Y11S4 削弱 TCSG12；无设计师笔记；配件无新增/数值/分发改动
 // 数据核查: 2026-11-09 复核 Ubisoft 官方 news-updates / Steam 官方 feed / 社区快讯 #6 全文 / 大阪 Major 官方指南 / WebSearch 近 14 天 —— 11/3 之后无新补丁、无热修复、无设计师笔记；配件零改动；武器主表零改动。修正 Y11S4 路线图：进攻方次要装备已砍、干员精通推迟至 Y12S1
 // 数据核查: 2026-11-12 复核 Ubisoft 官方 news-updates / Steam 官方 feed（近 8 条）/ 社区快讯 #6 / 多源近 7-14 天检索 —— 11/9 官方发布 Y11S4 揭晓直播公告（11/14 21:30 ET）；11/3 之后仍无新补丁、无热修复、无设计师笔记；配件与武器主表零改动
+// 数据核查: 2026-11-16 复核 Ubisoft 官方赛季页（/seasons/vitalsignal）全文 + news-updates + 多源交叉 —— 11/15 揭晓 Y11S4「Operation Vital Signal」（12/1 上线 / TS 11/16）：新冲锋枪 MBZ-19（33 伤害 / 750 RPM / 64 发，Warden·Thunderbird·Jäger）、TCSG12 75→50、ACS12 69→45 + 弹匣 30→20、Doc 重制（E-Heal Monitor）、Thunderbird Kóna 3→4 / 15s→10s。均为下赛季预告，武器主表与干员档案维持 Y11S3.3 实装值，待 12/1 落地；配件零改动
 // 瞄具体系已按 Y9S1 "Deadly Omen" 重构: 1.0x / 2.5x / 3.5x 三大类
 // 分类体系: 主武器7类 + 副武器4类
 // ============================================
@@ -2932,6 +2933,13 @@ const OPERATORS = [
 
 // ---- 官方更新信息 ----
 const UPDATES = [
+    {
+        type: 'info',
+        date: '2026-11-15',
+        title: 'Y11S4「Operation Vital Signal 庇护行动」揭晓 — 12/1 上线，新冲锋枪 MBZ-19 + TCSG12 75→50 / ACS12 69→45（弹匣 30→20）',
+        content: '<ul><li>🏆 <strong>赛季正式公布</strong>：Y11S4 <strong>Operation Vital Signal（庇护行动）</strong>于 11/15 大阪 Major（BLAST R6 Major Osaka）总决赛前揭晓，官方赛季页已上线 —— <strong>2026-12-01 正式上线</strong>，<strong>测试服 11/16 开放</strong>。Y11 收官季，<strong>不新增干员</strong>（干员总数维持 78，Y12 起每季回归一名新干员）</li><li>🔫 <strong>新武器 MBZ-19（本站尚未录入，待 12/1 实装）</strong>：新增防守方冲锋枪，9mm 螺旋弹匣（野牛系原型），官方口径 <strong>33 伤害 / 750 RPM / 64 发弹匣</strong>，定位「中近距离持续压制」；配发 <strong>Warden、Thunderbird、Jäger</strong> 主武器栏。⚠️ 官方季页与各站均<strong>未公布配件兼容性与衰减曲线</strong>（SiegeGG 记 65 发，与官方 64 发冲突 → 采信官方）</li><li>🎯 <strong>TCSG12 削弱</strong>（Kaid / Goyo / Sentry）：伤害 <strong>75 → 50</strong>；按本站 slug 衰减模型 min = floor(50×0.6) 应为 <strong>30</strong>（原 45），起止仍 15–25m —— 官方仅给伤害值，衰减为模型推算，待 12/1 实测校验</li><li>🎯 <strong>ACS12 削弱</strong>（Maestro / Alibi / Azami）：伤害 <strong>69 → 45</strong>、弹匣 <strong>30 → 20</strong>、备弹匣 <strong>4 → 6</strong>（总弹量维持 120 发）；min = floor(45×0.6) = <strong>27</strong>（原 41）。官方说明：伤害与同类武器对齐，用更多弹匣分摊总弹量以强调「每发都要打中」</li><li>🩺 <strong>Doc 重制（Y11 最后一次 remaster）</strong>：刺激手枪 → <strong>E-Heal Monitor</strong>，可跨墙 / 跨层 / 全图远程治疗并拉起倒地队友，同一时间仅一名目标，保留自疗（自疗略慢于治疗队友）；EMP 可禁用该装置与干员身上贴片。主武器 MP5 / P90 / SG-CQB 与副武器 P9 / LFP586 / Bailiff 410 <strong>全部保留</strong>；次要装备官方季页仍列防弹摄像头 + 铁丝网，第三方（PC Games / SceneGamers）称<strong>新增机动护盾</strong> → 存疑，待补丁笔记核实</li><li>🐦 <strong>Thunderbird 加强</strong>：Kóna 站 <strong>3 → 4 个</strong>、冷却 <strong>15s → 10s</strong>、可清除眩晕 / 震撼状态并给予 <strong>1.5s</strong> 免疫，且<strong>优先清状态再治疗</strong>；同时获得 MBZ-19</li><li>🧱 <strong>半加固（Half Reinforcements）仅限 Testing Grounds</strong>（2027-01-19 至 02-02，共 2 周），仅 Alibi / Frost / Sentry / Tachanka / Thunderbird 的装备位可选，<strong>不进正式服、不计入本站配件/装备数据</strong></li><li>✅ <strong>配件结论（本轮重点）：Y11S4 无任何配件改动</strong> —— 枪管 / 握把 / 瞄具<strong>零新增、零数值调整、零分发变更</strong>；与配件相关的唯一变化是 Doc 次要装备传闻新增机动护盾（属装备非配件）。另有纯外观项：新增「武器瞄具颜色」设置（可调准星与激光颜色）</li><li>📋 <strong>其他同期内容</strong>：排位拆分为 Ranked Solo/Duo 与 Flex（4 人队不可排位，双排可被跨队列补位）、排位解锁等级 50 → 30、Bank 针对性改版（后巷新增进攻入口）、Yacht / Favela / Tower 现代化、社交中心 + 邀请码、包裹一次开 10 个、冬季每日奖励 12/1–1/15、Doom 联动 12/22、Tubarão 降价至 10,000 声望</li><li>⏳ <strong>本站处理口径</strong>：以上数值均为<strong>下赛季预告</strong>，游戏内当前仍为 Y11S3.3 值 → <strong>武器主表 / 干员档案维持现状不改</strong>，待 12/1 正式上线后一次性落地（MBZ-19 建条目 + TCSG12 / ACS12 伤害与衰减 + Doc / Thunderbird 档案）</li></ul>',
+        link: 'https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/seasons/vitalsignal'
+    },
     {
         type: 'info',
         date: '2026-11-09',

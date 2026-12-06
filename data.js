@@ -1184,7 +1184,7 @@ const WEAPON_EXTENDED = {
     },
     'MBZ-19': {
         sights: ['red_dot', 'holographic', 'reflex'],
-        sightNote: '官方设计师笔记仅列「机瞄 + 倍镜（Sight）」，未标倍率；表中 1.0x 型号按军械库通用口径列出',
+        sightNote: '仅 1.0x 红点 / 全息 / 反射，无放大倍镜（Fandom 未列任何倍镜型号，灰机词条同样无倍镜；符合 Y10S3 起防守方自动武器移除 >1x 倍镜的规则）',
         underbarrel: true, mobility: 50,
         reloadTactical: 3.4, reloadEmpty: null,
         recoil: { vertical: 'low', horizontal: 'low', pattern: '后坐力平顺易控，750 RPM 低射速配合 64 发弹匣适合持续压制' },
@@ -2005,15 +2005,18 @@ const WEAPON_DETAILS = {
 
     // ===== 冲锋枪 =====
     'MBZ-19': {
-        realName: 'MBZ-19',
-        caliber: '9mm',
-        country: null,
-        manufacturer: null,
+        realName: 'PP-19 Bizon',
+        caliber: '9×19mm Parabellum',
+        country: '🇷🇺 俄罗斯',
+        manufacturer: '卡拉什尼科夫集团（Kalashnikov Concern）',
         trivia: [
             'Y11S4「Operation Vital Signal」新增的防守方冲锋枪，采用螺旋（helical）弹匣造型。',
+            '现实原型为俄罗斯 PP-19「Bizon」冲锋枪（维克托·卡拉什尼科夫 1993 年设计）：枪管下方为螺旋弹匣，9×19mm 版 53 发、9×18mm Makarov 版 64 发 —— 游戏内 64 发弹匣正沿用了这一标志性设计。（Fandom：词条由 PP-19 Bizon 重定向至 MBZ-19；灰机亦标注 9 毫米口径）',
+            '彩蛋：俱乐部会所（Club House）军械库曾摆放数把低模 PP-19 Bizon，后被移除并替换为预告该枪入场的剪影。',
             '官方定位为 SMG 类别中弹匣容量最大者：33 伤害 / 750 RPM / 64 发弹匣 / 3 个弹匣 / 总弹 192 发 / 装填 3.4s。',
             '破坏力 Low，击中木质构件（studs）不会将其破坏。',
             '配件槽位：无握把槽；枪管可用制退器 / 补偿器 / 消焰器 / 消音器 / 延伸枪管；下挂可选激光。',
+            '瞄具仅 1.0x 红点 / 全息 / 反射，无放大倍镜（Fandom 未列任何倍镜型号，灰机词条同样无倍镜）。',
             '分配给 Warden、Thunderbird、Jäger 三名防守方干员。'
         ]
     },
@@ -2740,7 +2743,7 @@ const WEAPON_IMAGES = {
     'POF-9': { thumb: null, recoil: null, huijiRecoil: 'a/af/Backlash_pof9_%E6%97%A0%E6%8F%A1%E6%8A%8A_%E6%97%A0%E6%9E%AA%E5%8F%A3.jpg', huijiThumb: 'f/f1/R6S_wpn_POF-9.png' },
     'PCX-33':          { thumb: null, recoil: null }, // 灰机wiki暂无此武器后坐力图
     'XK23':            { thumb: null, recoil: null }, // Y11S2新武器，暂无图片资源
-    'MBZ-19':          { thumb: null, recoil: null }, // Y11S4新武器，暂无图片资源
+    'MBZ-19':          { thumb: '0/0f/R6S_MBZ-19_Preview.webp', huijiThumb: 'c/c1/R6S_wpn_MBZ-19.png', recoil: null }, // Y11S4新武器；灰机渲染图 17.9KB 为主源，Fandom 预览图作回退
 
     // === 冲锋枪 ===
     'FMG-9':           { thumb: 'f/f2/R6S_FMG-9.png', recoil: null, huijiRecoil: 'c/ca/Backlash_fmg9_%E6%97%A0%E6%8F%A1%E6%8A%8A_%E6%97%A0%E6%9E%AA%E5%8F%A3.jpg' },

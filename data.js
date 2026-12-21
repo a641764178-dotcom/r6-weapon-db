@@ -11,6 +11,7 @@
 // 版本基准: Y11S4 "Operation Vital Signal" (2026-12-01) — 已落地：新枪 MBZ-19 建条目（33/750/64/falloff 18-28-19 / ext 21-28-29）、TCSG12 75→50（min 30）、ACS12 69→45·弹匣 30→20（min 27）、Doc 重制（E-Heal Monitor）、Thunderbird Kóna 3→4 / 15s→10s、Warden·Thunderbird·Jäger 主武器新增 MBZ-19
 // 数据核查: 2026-12-03 复核 Ubisoft 官方 news-updates（含 12/1 Patch Notes Addendum 全文）+ 赛季页 BALANCING 全文 + GitHub hanslhansl 12/1 实测提交 —— Y11S4 已上线；Addendum 仅含 Alpha Pack 与 Bug 修复，无数值改动；武器数值与实测曲线逐点吻合；配件仅 MBZ-19 新槽位，既有武器零改动
 // 数据核查: 2026-12-17 复核 Ubisoft 官方 news-updates（含 12/15 Y11S4.1 Patch Notes 全文 + Freeze For All 活动公告）+ Steam 官方 feed + GitHub hanslhansl 提交（HEAD 仍 680be5d / 12-01，无新数据）—— 12/15 发布 Y11S4.1：Osa 护盾 2→3、Flores 自爆车 11s→2.2s / 伤害范围 1.5→2m / 环境破坏 3→4m、Thorn 铁丝网→观测工具阻拦器；武器伤害·射速·弹匣·衰减与配件零改动；Freeze For All 活动 12/15–1/5 纯活动
+// 数据核查: 2026-12-21 复核 Ubisoft 官方 news-updates（含 12/18 Year 11 Retrospective / Community Checkpoint #7 全文）+ Steam 官方 feed + GitHub hanslhansl 提交（HEAD 仍 680be5d / 12-01，无新数据）+ 多源检索 —— 12/15 Y11S4.1 之后无新补丁、无热修复、无新设计师笔记（最新仍 11/17 Y11S4 DN）；12/18 发布年终回顾：Snake（F2 / PMR90A2 + Tacit .45）与 Noor（Commando-9 / ALDA 5.56 + 1911 Tacops / Bailiff 410）装备与本站一致、明示 4.2 更新将再带来一轮干员重平衡；回顾稿把 Flores 自爆车写作「2 秒」（补丁笔记精确值 2.2s → 本站维持 2.2s）；武器伤害·射速·弹匣·衰减与配件零改动
 // 瞄具体系已按 Y9S1 "Deadly Omen" 重构: 1.0x / 2.5x / 3.5x 三大类
 // 分类体系: 主武器7类 + 副武器4类
 // ============================================
@@ -2968,6 +2969,13 @@ const OPERATORS = [
 
 // ---- 官方更新信息 ----
 const UPDATES = [
+    {
+        type: 'info',
+        date: '2026-12-18',
+        title: 'Year 11 年终回顾（Community Checkpoint #7，12/18）— 确认 Y11S4.2 将再来一轮干员重平衡；武器 / 配件零改动',
+        content: '<ul><li>📰 <strong>发布信息</strong>：育碧 <strong>12/18</strong> 发布 <strong>Rainbow Six Siege Year 11 Retrospective</strong>（2026 年最后一期 Community Checkpoint #7，配合官方 Twitch 节目成文）—— 按赛季回顾 Y11 全年改动，<strong>不含任何新数值</strong></li><li>🔫 <strong>干员武器确认（与本站武器归属 / 装备一致）</strong>：<strong>Solid Snake</strong> — 主武器 <strong>F2 突击步枪 / PMR90A2 精确射手步枪</strong>，副武器 <strong>Tacit .45</strong>，装备 破片手榴弹 / 闪光手榴弹 / 冲击 EMP 手榴弹 / 烟雾手榴弹 / 突破炸药；<strong>Noor</strong> — 主武器 <strong>Commando-9 / ALDA 5.56</strong>，副武器 <strong>1911 Tacops / Bailiff 410</strong>，装备 机动护盾 / 倒刺铁丝网</li><li>🧭 <strong>平衡前瞻（官方原文）</strong>：「The 4.2 update will bring another Operator rebalance as well.」→ <strong>Y11S4.2 将再带来一轮干员重平衡</strong>；具体内容 / 日期 / 是否涉及武器数值官方尚未公布，本站不提前改动</li><li>⚠️ <strong>数值精度口径</strong>：回顾稿把 Flores 自爆车写作「reach full speed in 2 seconds（down from 11）」属四舍五入，<strong>补丁笔记（12/15）精确值 2.2s → 本站干员档案维持 2.2 秒</strong>；同稿称第 4 赛季于 12/3 开启（官方 12/1 上线口径），赛季上线日维持 12/1</li><li>📜 <strong>回顾要点（均为历史内容，已在库，无新增数值）</strong>：Y11 新补丁节奏 —— 每季 <strong>两个大改 + 两个小改</strong>；4.1 取向「更少但更有感」；Dokkaebi 重制（Jegeo Payload 定向引爆 / 隔墙远距骇入 / 新枪 XK23）；Noor 季中加强（荷鲁斯之枪钻入 2s→1.5s、破盾强度 30%→100%、直击 50→80、换出 0.9s→0.4s）；Ranked 3.0、传奇分段、社交中心、Solo/Duo 与 Flex 排位</li><li>🔫 <strong>武器 / 配件零改动</strong>：全文<strong>无任何武器伤害 / 射速 / 弹匣 / 衰减数值调整</strong>，亦无配件新增、数值调整或分发 / 兼容性变化</li><li>✅ <strong>截至 12/21 核查</strong>：最新补丁仍为 12/15 Y11S4.1；无热修复；最新设计师笔记仍为 11/17 Y11S4 DN；GitHub 实测源 HEAD 仍 <code>680be5d</code>（12/01）→ 武器主表 114 把零改动</li></ul>',
+        link: 'https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/2CAC86lOMeOrA5ukFFWErW/rainbow-six-siege-year-11-retrospective-solid-snake-collaboration-ranked-30-noor-and-more'
+    },
     {
         type: 'patch',
         date: '2026-12-15',

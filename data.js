@@ -1704,6 +1704,7 @@ const OPERATOR_ATTACHMENT_EXCEPTIONS = {
 
 // ---- 武器详细档案 ----
 // 数据来源: Fandom Wiki / R6灰机Wiki / Ubisoft官方
+// 2026-12-24 补录 WEAPON_DETAILS：为原先缺失的 20 把副武器补齐档案（94 → 114 全覆盖），逐条按「灰机wiki 词条（现实原型/琐事）优先、Fandom 词条次之」整理，trivia 内标注来源
 const WEAPON_DETAILS = {
     // ===== 突击步枪 =====
     'M4': {
@@ -2701,6 +2702,224 @@ const WEAPON_DETAILS = {
             'Bailiff 410 是游戏中唯一的「左轮霰弹枪」：采用转轮式枪膛，但发射的是 .410 口径霰弹（单发多弹丸），现实原型为 Taurus Judge 系列。',
             '正因发射霰弹，它既能对人造成伤害，也能像霰弹枪一样破坏软墙面开洞——是少数同时兼顾「战斗」与「开洞」功能的副武器。',
             '游戏内内置红点瞄具，固定不可更换；分类归入「左轮」而非「手枪」，以体现其转轮霰弹枪的特殊定位。'
+        ]
+    },
+
+    // ===== 副武器 - 2026-12-24 补录（原缺档案的 20 把：灰机wiki 现实原型/琐事 + Fandom 词条）=====
+    '5.7 USG': {
+        realName: 'FN Five-seveN USG',
+        caliber: '5.7x28mm',
+        country: '🇧🇪 比利时',
+        manufacturer: 'FN Herstal',
+        trivia: [
+            '现实原型为 FN Five-seveN（灰机wiki 写作 FN57，Fandom 写作 Five-seven），发射 5.7×28mm SS190 弹；2000 年代初 NATO 单兵自卫武器（PDW）弹药选型中，5.7×28mm 综合表现胜过 H&K 4.6×30mm 并被推荐为标准（灰机wiki）。',
+            '20+1 发是全部手枪中最高的弹匣容量，代价是单发伤害偏低（灰机wiki / Fandom）。',
+            'Zero 的 5.7 USG 自带消音器且不可更换枪口；常规干员中制退器仅 FBI SWAT（Ash / Thermite / Castle / Pulse）、Nøkk、Fenrir 可装。'
+        ]
+    },
+    'P226 MK 25': {
+        realName: 'SIG Sauer P226 Mk 25',
+        caliber: '9x19mm Parabellum',
+        country: '🇩🇪 德国',
+        manufacturer: 'SIG Sauer',
+        trivia: [
+            '1984 年参加美军 XM9 手枪选型，因报价（含清洁套件与备用弹匣）惜败于 Beretta 92F，却凭精度与可靠性受到执法机构与特战单位青睐（灰机wiki）。',
+            'P226 没有常规意义的手动保险，击锤解脱杆常被新手误认成空仓挂机解脱钮（灰机wiki）。',
+            'Fandom 指出：只有美国海军海豹突击队使用 Mk 25 这一编号且应写作「MK25」，游戏里 S.A.S. 干员使用的型号实为英军编号 L105A2。'
+        ]
+    },
+    'M45 MEUSOC': {
+        realName: 'Colt M45 MEUSOC（M1911 定制型）',
+        caliber: '.45 ACP',
+        country: '🇺🇸 美国',
+        manufacturer: 'Colt / 美国海军陆战队军械师',
+        trivia: [
+            'M45 MEUSOC 以经典 M1911 平台为基础深度改装：比赛级枪管、改良扳机与照门、加长握把保险，并由美国海军陆战队军械师手工装配调校（Fandom）。',
+            '和 PMM 一样走「小弹匣 + 高单发伤害 + 快换弹」路线：7+1 发、58 伤害（Fandom）。',
+            '游戏内仅 FBI SWAT 的 Ash / Castle / Thermite / Pulse 使用。'
+        ]
+    },
+    'P9': {
+        realName: 'FN FNP-9',
+        caliber: '9x19mm Parabellum',
+        country: '🇧🇪 比利时',
+        manufacturer: 'FN Herstal（FNH USA）',
+        trivia: [
+            '现实原型为 FN Herstal 的 FNP 系列手枪中的 FNP-9 型（P9 即其缩写），Fandom 词条标注为「FN FNP」。',
+            '以机瞄清晰、后坐力极小著称；消音后的 P9 伤害仍与未消音的 RG15 持平（Fandom）。',
+            '16+1 发弹匣 + 45 伤害，是「中等伤害 + 大弹匣」的万金油型手枪（Fandom）。'
+        ]
+    },
+    'GSH-18': {
+        realName: 'GSh-18',
+        caliber: '9x19mm Parabellum',
+        country: '🇷🇺 俄罗斯',
+        manufacturer: 'KBP 仪器设计局（图拉）',
+        trivia: [
+            '由格拉亚泽夫与希普诺夫在图拉设计，名字即取自两位设计师姓氏，数字 18 指 18 发弹匣容量（Fandom）。',
+            '与 P12 共用同一套伤害模型（伤害与衰减曲线完全一致），优势在于弹匣与备弹更多（Fandom）。',
+            '18+1 发是游戏内手枪弹匣容量第二高，仅次于 5.7 USG 的 20+1。'
+        ]
+    },
+    'P12': {
+        realName: 'H&K USP .45 Tactical',
+        caliber: '.45 ACP',
+        country: '🇩🇪 德国',
+        manufacturer: 'Heckler & Koch',
+        trivia: [
+            '灰机wiki：P12 是 USP.45 战术型在德国本土销售的叫法；P8、P10 均为 9mm，只有 P12 是 .45 ACP 口径。',
+            '游戏内枪口延长出的一截，正是用于螺接消音器的螺纹接口（灰机wiki）。',
+            'Fandom 指出：它的 15 发容量在现实中只有 9mm 版 USP 才做得到，.45 版应为 10–12 发；套筒刻「.45 Auto」，但 Blitz 精英皮肤版本刻的是「9×19mm」。'
+        ]
+    },
+    'Mk1 9mm': {
+        realName: 'Browning Hi-Power Mark I（P35）',
+        caliber: '9x19mm Parabellum',
+        country: '🇧🇪 比利时',
+        manufacturer: 'FN Herstal',
+        trivia: [
+            'Mark I 是 Browning Hi-Power（P35）的现代变体，去掉了原版的枪绳环（Fandom）。',
+            '与 P226 MK 25、P9 同属「万金油」手枪：换弹快、操控性好、容错率高（Fandom）。'
+        ]
+    },
+    'PRB92': {
+        realName: 'Taurus PT92',
+        caliber: '9x19mm Parabellum',
+        country: '🇧🇷 巴西',
+        manufacturer: 'Taurus',
+        trivia: [
+            'Taurus 在圣保罗的前 Beretta 工厂生产，结构与 Beretta 92 几乎完全相同（Fandom）。',
+            '同型变体即 Caveira 的 Luison（Fandom）。',
+            '伤害模型与 5.7 USG 完全一致，但战术换弹偏慢，空仓换弹是全部手枪中最慢的（Fandom）。'
+        ]
+    },
+    'P229': {
+        realName: 'SIG Sauer P229',
+        caliber: '.40 S&W',
+        country: '🇩🇪 德国',
+        manufacturer: 'SIG Sauer',
+        trivia: [
+            '1992 年推出，是 P228 的发展型（P228 又源自 P226），为承受更大威力弹药而加厚了套筒（Fandom）。',
+            '游戏内使用 .40 S&W 口径、12+1 发；Fandom 认为这套弹匣容量对它的伤害模型来说偏低。'
+        ]
+    },
+    'Q-929': {
+        realName: 'Norinco QSZ-92（92 式手枪）',
+        caliber: '9x19mm Parabellum',
+        country: '🇨🇳 中国',
+        manufacturer: 'Norinco（北方工业）',
+        trivia: [
+            '现实 9mm 型 QSZ-92 标准弹匣为 15 发，游戏内 Q-929 只有 10 发；Lesion 精英皮肤动画中有一句「Q-929 弹容量被削减」的台词（Fandom）。',
+            '套筒侧面刻有「CF-07」——那是现实中一款源出 QSZ-92 的冷门手枪型号（Fandom）。',
+            '9mm 手枪中单发伤害最高（Caveira 的 Luison 除外），后坐力偏大，建议装制退器（Fandom）。'
+        ]
+    },
+    'RG15': {
+        realName: 'VIS 100（原 PR-15 Ragun）',
+        caliber: '9x19mm Parabellum',
+        country: '🇵🇱 波兰',
+        manufacturer: 'FB "Łucznik" Radom',
+        trivia: [
+            '波兰 Radom 厂为军警研制的 VIS 100，原名 PR-15 Ragun，游戏内化名 RG15（Fandom）。',
+            '拥有专属的绿色激光指示器（常规为红色），是游戏内唯一（Fandom）。',
+            '38 点伤害是全部手枪中最低，但自带红点瞄具、精度出色（Fandom）。'
+        ]
+    },
+    '1911 TACOPS': {
+        realName: 'Colt M1911 平台（TACOPS 战术型）',
+        caliber: '.45 ACP',
+        country: '🇺🇸 美国',
+        manufacturer: 'Colt（M1911 平台）',
+        trivia: [
+            '灰机wiki：1911 TACOPS 即「特战 M1911」，沿用 .45 ACP 与 M1911 的手动保险 / 握把保险 / 半待击三重保险结构。',
+            'M1911 诞生于一战前夕，因结构简单、威力大而被广泛使用（灰机wiki）。',
+            '游戏内为 Maverick、Thorn、Noor 使用；伤害略低于同平台的 M45 MEUSOC，但衰减更平缓（Fandom）。'
+        ]
+    },
+    'USP40': {
+        realName: 'H&K USP40',
+        caliber: '.40 S&W',
+        country: '🇩🇪 德国',
+        manufacturer: 'Heckler & Koch',
+        trivia: [
+            'USP 是德国 HK 公司 1990 年代初研制的聚合物框架手枪，吸收了 MK23 SOCOM 的诸多设计，1993 年 1 月正式推出 USP40 型号（Fandom）。',
+            '游戏内默认配氚光夜视准星（Fandom）。'
+        ]
+    },
+    '.44 Mag Semi-Auto': {
+        realName: '.44 Auto Mag Pistol',
+        caliber: '.44 AMP',
+        country: '🇺🇸 美国',
+        manufacturer: 'Auto Mag Corporation',
+        trivia: [
+            '由 Auto Mag 公司于 1960 年代末设计，发射专用 .44 AMP 弹（Fandom）。',
+            '游戏内唯一自带低倍率瞄准镜的手枪；高伤害配高后坐力，偏中远距离点头用（Fandom）。'
+        ]
+    },
+    'SDP 9mm': {
+        realName: 'Sphinx SDP Compact Duty',
+        caliber: '9x19mm Parabellum',
+        country: '🇨🇭 瑞士',
+        manufacturer: 'Sphinx Systems',
+        trivia: [
+            '瑞士 Sphinx Systems 出品的高端手枪；Fandom 把它与 C75 Auto、P10 RONI 并列为 CZ-75 衍生型。',
+            '换弹极快（Fandom 记为 1.4 秒战术换弹，与 PMM 并列全武器最快）。',
+            '16+1 发弹匣 + 高于平均的伤害，是副武器里的全能型（Fandom）。'
+        ]
+    },
+    'P-10C': {
+        realName: 'CZ P-10 C',
+        caliber: '9x19mm Parabellum',
+        country: '🇨🇿 捷克',
+        manufacturer: 'Česká zbrojovka（CZ）',
+        trivia: [
+            '现实原型为捷克 CZ 的 CZ P-10 C，定位与 Glock 19 竞争的自卫手枪（Fandom）。',
+            '游戏内自带集成式红点瞄具；后坐力极易控制，但伤害偏低、腰射散布较大（Fandom）。',
+            '最初作为 Clash 的副武器选项推出，后被 Super Shorty 取代，直到 Y7S2「Vector Glare」才重新回到她的装备列表（Fandom）。'
+        ]
+    },
+    'TACIT .45': {
+        realName: 'AWC Amphibian S（Ruger Mk II）+ H&K Mark 23 SOCOM 下挂模块',
+        caliber: '.45 ACP',
+        country: '🇺🇸/🇩🇪 混合原型',
+        manufacturer: '虚构（AWC + H&K 混合）',
+        trivia: [
+            '外形取自 Snake 在《潜龙谍影 4》使用的 AWC Amphibian S（Ruger Mk II 消音型），下挂模块则来自《潜龙谍影》初代的 H&K Mark 23 SOCOM 手枪（Fandom）。',
+            '与原型 Ruger 的差别：游戏内加装了反射式瞄具，消音器为不同的虚构型号，激光模块也改到了下挂位置（Fandom）。',
+            'Solid Snake 使用该枪时另一只手会持刀；游戏文件中还存在未启用的专属制退器贴图，暗示原本设计有多种枪口选项（Fandom）。'
+        ]
+    },
+    '.44 Vendetta': {
+        realName: 'Smith & Wesson Model 629 "Stealth Hunter"',
+        caliber: '.44 Magnum',
+        country: '🇺🇸 美国',
+        manufacturer: 'Smith & Wesson',
+        trivia: [
+            '原型为 S&W Model 629 Performance Center 的「Stealth Hunter」变体：哑光黑不锈钢、6 发转轮、.44 Magnum（Fandom）。',
+            'Deimos 个人专属左轮，游戏内版比原型少了 Weaver 燕尾槽，改为在顶部导轨装镜（Fandom）。',
+            '与 Keratos .357 同为拥有「Full」破坏力的手枪 / 左轮，能打穿墙内木梁（Fandom）。'
+        ]
+    },
+    'ITA12S': {
+        realName: 'FABARM STF 12 Short Initial',
+        caliber: '12 Gauge',
+        country: '🇮🇹 意大利',
+        manufacturer: 'FABARM',
+        trivia: [
+            '现实原型为意大利 FABARM STF 12 Short Initial 短管泵动霰弹枪（Fandom 词条标注）。',
+            '早期因伤害低、扩散大被玩家戏称为「薯片发射器」（灰机wiki 琐事）。',
+            '出于平衡考虑，短枪管的 ITA12S 单发伤害反而高于同系列长枪管的 ITA12L（Fandom）。'
+        ]
+    },
+    'Super Shorty': {
+        realName: 'Remington 870 MCS（Masterkey 紧凑型）',
+        caliber: '12 Gauge',
+        country: '🇺🇸 美国',
+        manufacturer: 'Remington',
+        trivia: [
+            '名字与 2+1 发装弹取自 Serbu Super-Shorty，但模型其实是雷明顿 870 MCS「Masterkey」紧凑型（配 Cadex Defence 可拆枪托转接件），并非真正的 Serbu Super-Shorty（Fandom）。',
+            '真实的 870 MCS Masterkey 装弹为 3+1 发，游戏内按 Super Shorty 规格写成 2+1（Fandom）。',
+            '870 MCS 是可在超短副武器与全长主武器间模块化转换的霰弹枪；游戏内为手枪握把 + 10 英寸枪管的破门构型（灰机wiki）。'
         ]
     }
 };

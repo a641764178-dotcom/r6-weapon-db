@@ -12,6 +12,7 @@
 // 数据核查: 2026-12-03 复核 Ubisoft 官方 news-updates（含 12/1 Patch Notes Addendum 全文）+ 赛季页 BALANCING 全文 + GitHub hanslhansl 12/1 实测提交 —— Y11S4 已上线；Addendum 仅含 Alpha Pack 与 Bug 修复，无数值改动；武器数值与实测曲线逐点吻合；配件仅 MBZ-19 新槽位，既有武器零改动
 // 数据核查: 2026-12-17 复核 Ubisoft 官方 news-updates（含 12/15 Y11S4.1 Patch Notes 全文 + Freeze For All 活动公告）+ Steam 官方 feed + GitHub hanslhansl 提交（HEAD 仍 680be5d / 12-01，无新数据）—— 12/15 发布 Y11S4.1：Osa 护盾 2→3、Flores 自爆车 11s→2.2s / 伤害范围 1.5→2m / 环境破坏 3→4m、Thorn 铁丝网→观测工具阻拦器；武器伤害·射速·弹匣·衰减与配件零改动；Freeze For All 活动 12/15–1/5 纯活动
 // 数据核查: 2026-12-21 复核 Ubisoft 官方 news-updates（含 12/18 Year 11 Retrospective / Community Checkpoint #7 全文）+ Steam 官方 feed + GitHub hanslhansl 提交（HEAD 仍 680be5d / 12-01，无新数据）+ 多源检索 —— 12/15 Y11S4.1 之后无新补丁、无热修复、无新设计师笔记（最新仍 11/17 Y11S4 DN）；12/18 发布年终回顾：Snake（F2 / PMR90A2 + Tacit .45）与 Noor（Commando-9 / ALDA 5.56 + 1911 Tacops / Bailiff 410）装备与本站一致、明示 4.2 更新将再带来一轮干员重平衡；回顾稿把 Flores 自爆车写作「2 秒」（补丁笔记精确值 2.2s → 本站维持 2.2s）；武器伤害·射速·弹匣·衰减与配件零改动
+// 数据核查: 2026-12-24 复核 Ubisoft 官方 news-updates（en-us + 中文 / 繁体 / 多区域站）+ Steam 官方 feed（359550）+ GitHub hanslhansl 提交（HEAD 仍 680be5d / 12-01，无新数据）+ 多源检索 —— 12/18 之后唯一新增 = 12/22 DOOM 联名「Tachanka 毁灭战士」精英套装（2,670 Cr）+ DOOM 武器皮肤同捆（2,160 Cr：SIX12 SD / BOSG.12.2 / Spear .308）+ 完整同捆 4,500 Cr，纯外观、零数值；无新补丁、无热修复（最新仍 12/15 Y11S4.1）、无新设计师笔记（仍 11/17 Y11S4 DN）；武器伤害·射速·弹匣·衰减与配件零改动
 // 瞄具体系已按 Y9S1 "Deadly Omen" 重构: 1.0x / 2.5x / 3.5x 三大类
 // 分类体系: 主武器7类 + 副武器4类
 // ============================================
@@ -2969,6 +2970,13 @@ const OPERATORS = [
 
 // ---- 官方更新信息 ----
 const UPDATES = [
+    {
+        type: 'info',
+        date: '2026-12-22',
+        title: 'DOOM 联动「Tachanka 毁灭战士」精英套装上架（12/22）— 纯外观同捆，武器 / 配件零改动',
+        content: '<ul><li>🎮 <strong>发布信息</strong>：育碧 <strong>12/22</strong> 发布官方公告 <strong>Tachanka Unleashes Hell in Rainbow Six Siege</strong> —— DOOM 联名同捆上线游戏内商店，兑现 <strong>11/15 赛季揭晓时预告的「Doom 联动 12/22」</strong>（Y11S4 路线图内的联名项）</li><li>🎁 <strong>Tachanka DOOM 精英套装（2,670 R6 Credits）</strong>：3D 头饰（DOOM Slayer 护甲头盔）+ 3D 制服 + <strong>9x19VSN 3D 武器皮肤</strong> + DOOM 风格胜利动作 + <strong>Bearing 9 / DP27 / GSH-18 / PMM 武器皮肤</strong> + Shumikha 发射器装备皮肤 + 挂饰 + 干员卡</li><li>🔫 <strong>DOOM 武器皮肤同捆（2,160 R6 Credits）</strong>：<strong>SIX12 SD → BFG-9000</strong>、<strong>BOSG.12.2 → Super Shotgun</strong>、<strong>Spear .308 → Plasma Rifle</strong>；另有含全部内容的 <strong>DOOM 完整同捆（4,500 Credits）</strong></li><li>📝 <strong>名称口径</strong>：官方原文把 BOSG.12.2 写作「BOSG122」、Spear .308 写作「SPEAR 308」→ 对应本站 <code>BOSG.12.2</code>（slug）与 <code>Spear .308</code>（ar）；以上<strong>仅为枪械皮肤</strong>，不新增武器、不改动数值 / 配件 / 持有干员</li><li>🔫 <strong>武器 / 配件零改动</strong>：公告全文<strong>无任何伤害 / 射速 / 弹匣 / 衰减调整</strong>，亦无配件新增、数值调整或分发 / 兼容性变化；Tachanka 武器归属维持 9x19VSN / DP27 / Bearing 9 / GSh-18 / PMM + Shumikha</li><li>✅ <strong>截至 12/24 核查</strong>：最新补丁仍为 <strong>12/15 Y11S4.1</strong>；无热修复；最新设计师笔记仍为 11/17 Y11S4 DN；GitHub 实测源 HEAD 仍 <code>680be5d</code>（12/01）→ 武器主表 114 把零改动；Freeze For All 持续至 1/5</li></ul>',
+        link: 'https://www.ubisoft.com/en-us/game/rainbow-six/siege/news-updates/38hFqYg8FeuMtxNBPwLo0x/tachanka-unleashes-hell-in-rainbow-six-siege'
+    },
     {
         type: 'info',
         date: '2026-12-18',
